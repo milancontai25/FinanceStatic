@@ -689,7 +689,7 @@
             submitHandler: function (form) {
                 $.ajax({
                     type: "POST",
-                    url: "mail.php",
+                    url: "submit.php",
                     data: $(form).serialize(),
                     success: function () {
                         $( "#loader").hide();
